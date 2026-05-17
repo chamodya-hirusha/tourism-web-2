@@ -1,0 +1,155 @@
+export interface TourPackage {
+  id: string;
+  name: string;
+  type: 'Beach Escape' | 'Hill Country Tour' | 'Wildlife Safari' | 'Cultural Journey' | 'Luxury Honeymoon' | 'Adventure Trips';
+  tier: 'Budget' | 'Starter' | 'Premium';
+  price: number;
+  duration: string;
+  rating: number;
+  reviewsCount: number;
+  image: string;
+  locations: string[];
+  highlights: string[];
+  description: string;
+  activities: string[];
+}
+
+export const packages: TourPackage[] = [
+  {
+    id: 'p1',
+    name: 'Southern Golden Sands',
+    type: 'Beach Escape',
+    tier: 'Starter',
+    price: 699,
+    duration: '5 Days / 4 Nights',
+    rating: 4.9,
+    reviewsCount: 124,
+    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80',
+    locations: ['Galle', 'Mirissa', 'Hikkaduwa', 'Bentota'],
+    highlights: ['Whale watching in Mirissa', 'Stilt fishing photoshoot', 'Galle Fort walking tour', 'Sea turtle hatchery visit'],
+    description: 'Immerse yourself in pristine blue oceans and golden shorelines. Features whale watching, historical Dutch Fort walk, and premium 4-star beachfront resort stays.',
+    activities: ['Surfing', 'Snorkeling', 'Boat Cruise', 'Spa Therapy'],
+  },
+  {
+    id: 'p2',
+    name: 'Tea Trails & Misty Mountains',
+    type: 'Hill Country Tour',
+    tier: 'Starter',
+    price: 849,
+    duration: '7 Days / 6 Nights',
+    rating: 4.8,
+    reviewsCount: 98,
+    image: 'https://images.unsplash.com/photo-1545161296-d9c2c241f2ad?auto=format&fit=crop&w=800&q=80',
+    locations: ['Kandy', 'Nuwara Eliya', 'Ella'],
+    highlights: ['Scenic Ella Odyssey train ride', 'Nine Arch Bridge visit', 'Hiking Little Adams Peak', 'Tea factory tour & tea tasting'],
+    description: 'Breathe in the fresh mountain air of Ella and Nuwara Eliya. Take the world-renowned scenic train journey amidst vast green tea estates.',
+    activities: ['Train Ride', 'Hiking', 'Tea Tasting', 'Waterfalls View'],
+  },
+  {
+    id: 'p3',
+    name: 'Jungle & Safari Expedition',
+    type: 'Wildlife Safari',
+    tier: 'Starter',
+    price: 920,
+    duration: '6 Days / 5 Nights',
+    rating: 4.9,
+    reviewsCount: 76,
+    image: 'https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=800&q=80',
+    locations: ['Yala', 'Udawalawe', 'Bundala'],
+    highlights: ['Luxury glamping near Yala', 'Leopard tracking safari', 'Elephant transit home visit', 'Birdwatching at Bundala lagoon'],
+    description: 'Track the legendary Sri Lankan leopards, spot massive herds of wild elephants, and enjoy premium glamping underneath starlit jungle skies.',
+    activities: ['4x4 Safari Jeep', 'Night Glamping', 'Wildlife Photography', 'Jungle Walk'],
+  },
+  {
+    id: 'p4',
+    name: 'Ancient Kingdoms & Heritage',
+    type: 'Cultural Journey',
+    tier: 'Starter',
+    price: 799,
+    duration: '6 Days / 5 Nights',
+    rating: 4.7,
+    reviewsCount: 112,
+    image: 'https://images.unsplash.com/photo-1588598126707-160fa4e82dfd?auto=format&fit=crop&w=800&q=80',
+    locations: ['Sigiriya', 'Anuradhapura', 'Polonnaruwa', 'Dambulla'],
+    highlights: ['Climbing Sigiriya Lion Rock', 'Dambulla Golden Cave Temple tour', 'Ancient ruins cycling tour', 'Polonnaruwa ancient palace walk'],
+    description: 'Travel back in time to the 5th century. Discover massive stupas, historic cave temples, and the majestic fortress floating in the sky.',
+    activities: ['Cycling', 'Rock Climbing', 'Temple Walks', 'Village Tour'],
+  },
+  {
+    id: 'p5',
+    name: 'Tropical Honeymoon Royalty',
+    type: 'Luxury Honeymoon',
+    tier: 'Premium',
+    price: 1899,
+    duration: '8 Days / 7 Nights',
+    rating: 5.0,
+    reviewsCount: 45,
+    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+    locations: ['Bentota', 'Nuwara Eliya', 'Tangalle'],
+    highlights: ['Private beach candlelit dinners', 'Helicopter tour over Sigiriya', 'Couple spa sessions at Anantara', 'Luxury pool villa stays'],
+    description: 'Designed exclusively for couples seeking ultra-premium privacy, curated romantic experiences, and luxury boutique resorts across paradise.',
+    activities: ['Candlelight Dinner', 'Helicopter Ride', 'Couple Spa', 'Sunset Sailing'],
+  },
+  {
+    id: 'p6',
+    name: 'The Ultimate Island Adrenaline',
+    type: 'Adventure Trips',
+    tier: 'Starter',
+    price: 749,
+    duration: '6 Days / 5 Nights',
+    rating: 4.8,
+    reviewsCount: 63,
+    image: 'https://images.unsplash.com/photo-1516690561799-46d8f74f90f6?auto=format&fit=crop&w=800&q=80',
+    locations: ['Kitulgala', 'Ella', 'Arugam Bay'],
+    highlights: ['White water rafting in Kitulgala', 'Canyoning & waterfall abseiling', 'Surfing at Main Point Arugam Bay', 'Flying Ravana mega zipline'],
+    description: 'Satisfy your inner thrill-seeker with wild river rapids, massive waterfall descents, giant ziplines, and epic surfs in world-class swells.',
+    activities: ['Water Rafting', 'Surfing', 'Ziplining', 'Canyoning'],
+  },
+  // --- ADDED BUDGET FRIENDLY PACKAGES ---
+  {
+    id: 'p7',
+    name: 'Coastal Explorer Backpack',
+    type: 'Beach Escape',
+    tier: 'Budget',
+    price: 349,
+    duration: '5 Days / 4 Nights',
+    rating: 4.6,
+    reviewsCount: 188,
+    image: 'https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=800&q=80',
+    locations: ['Colombo', 'Hikkaduwa', 'Mirissa'],
+    highlights: ['Surfing lessons in Hikkaduwa', 'Backpacker social beach bonfire', 'Train ride along Southern coast', 'Local street food walking tour'],
+    description: 'Explore pristine sandy shores and beach culture on an affordable budget. Includes cozy, highly rated local homestays and public beach excursions.',
+    activities: ['Beach Bonfire', 'Local Food', 'Train Commute', 'Surfing Class'],
+  },
+  {
+    id: 'p8',
+    name: 'Highlands Backpack Classic',
+    type: 'Hill Country Tour',
+    tier: 'Budget',
+    price: 399,
+    duration: '6 Days / 5 Nights',
+    rating: 4.7,
+    reviewsCount: 142,
+    image: 'https://images.unsplash.com/photo-1516690561799-46d8f74f90f6?auto=format&fit=crop&w=800&q=80',
+    locations: ['Kandy', 'Ella', 'Hatton'],
+    highlights: ['Adam\'s Peak sunrise trek', 'Nine Arch Bridge observation spot', 'Local bus scenic experience', 'Budget organic tea farm tour'],
+    description: 'Perfect for backpacking wanderers. Hike spectacular waterfalls, climb Adam\'s Peak for stunning sunrises, and lodge in warm local guest houses.',
+    activities: ['Sunrise Trek', 'Hiking', 'Tea Farm Walk', 'Social Lodging'],
+  },
+  // --- ADDED ULTRA-PREMIUM PACKAGES ---
+  {
+    id: 'p9',
+    name: 'Presidential Estate Odyssey',
+    type: 'Hill Country Tour',
+    tier: 'Premium',
+    price: 2499,
+    duration: '9 Days / 8 Nights',
+    rating: 5.0,
+    reviewsCount: 18,
+    image: 'https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=800&q=80',
+    locations: ['Colombo', 'Ceylon Tea Trails', 'Galle Fort'],
+    highlights: ['Private chartered helicopter transfers', 'Stays at elite Relais & Châteaux Tea Trails villas', 'Personalized private chef dining', 'VVIP Airport Fast-Track access'],
+    description: 'Indulge in ultra-exclusive colonial tea bungalows, fly across the island in chartered luxury helicopters, and receive VVIP concierge treatment.',
+    activities: ['Helicopter Transfer', 'Private Chef', 'Spa Sanctuary', 'Historic Estates'],
+  }
+];
